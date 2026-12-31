@@ -3,4 +3,7 @@ AI-powered job application copilot that matches CVs to job descriptions, finds s
  ##Features
  •  CV and job description matching
  •  Skill gap detection
- •  Tailored cover letter generation
+ •  Tailored cover letter generation  
+Tech Stack
+ •  Python, FastAPI
+ •  LLM, RAG
