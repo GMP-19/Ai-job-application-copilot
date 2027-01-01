@@ -6,4 +6,10 @@ AI-powered job application copilot that matches CVs to job descriptions, finds s
  •  Tailored cover letter generation  
 Tech Stack
  •  Python, FastAPI
- •  LLM, RAG
+ •  LLM, RAG  
+Example request
+POST /match with JSON body:
+{"cv_text": "Python FastAPI", "job_description": "Python FastAPI Docker"}
+
+Example response:
+{"match_score": 67, "missing_keywords": ["docker"]}
