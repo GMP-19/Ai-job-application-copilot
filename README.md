@@ -12,4 +12,10 @@ POST /match with JSON body:
 {"cv_text": "Python FastAPI", "job_description": "Python FastAPI Docker"}
 
 Example response:
-{"match_score": 67, "missing_keywords": ["docker"]}
+{"match_score": 67, "missing_keywords": ["docker"]}  
+  
+Current status
+ •  Health endpoint working
+ •  Keyword match score working
+ •  Missing skills list working
+ •  Next: tailored cover letter
